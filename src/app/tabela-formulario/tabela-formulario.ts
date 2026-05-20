@@ -6,4 +6,6 @@ import { Component } from '@angular/core';
   templateUrl: './tabela-formulario.html',
   styleUrl: './tabela-formulario.css',
 })
-export class TabelaFormulario {}
+export class TabelaFormulario {
+  
+}

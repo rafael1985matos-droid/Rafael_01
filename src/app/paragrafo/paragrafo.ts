@@ -6,4 +6,6 @@ import { Component } from '@angular/core';
   templateUrl: './paragrafo.html',
   styleUrl: './paragrafo.css',
 })
-export class Paragrafo {}
+export class Paragrafo {
+  
+}
